@@ -9,13 +9,13 @@ on:
 jobs:
   test:
     name: Test (Elixir ${{matrix.elixir}} | Erlang/OTP ${{matrix.otp}})
-    runs-on: ubuntu-20.04
+    runs-on: ubuntu-22.04
     strategy:
       fail-fast: false
       matrix:
         include:
           # Latest supported versions
-          - otp: "27.2"
+          - otp: "27.2.4"
             elixir: "1.18"
             version-type: strict
             dialyzer: true
@@ -23,7 +23,7 @@ jobs:
             lint: true
 
           # Oldest supported versions
-          - otp: "21.3"
+          - otp: "24.2"
             elixir: "1.11.4"
             version-type: loose
 
