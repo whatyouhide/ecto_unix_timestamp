@@ -15,7 +15,7 @@ jobs:
       matrix:
         include:
           # Latest supported versions
-          - otp: "27.2"
+          - otp: "27.2.4"
             elixir: "1.18"
             version-type: strict
             dialyzer: true
